@@ -1,0 +1,14 @@
+{
+ "resourceIdentifier": "cobblemon:standard",
+ "hitbox": "player",
+ "names": [
+  "civilization.raid.name.arqueiros"
+ ],
+ "canDespawn": false,
+ "autoHealParty": true,
+ "allowProjectileHits": false,
+ "battleConfiguration": {
+  "canChallenge": true
+ },
+ "isInvulnerable": true
+}

@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "S  ",
+  "PCP",
+  "L L"
+ ],
+ "key": {
+  "S": {"item": "minecraft:stick"},
+  "P": {"tag": "minecraft:planks"},
+  "C": {"item": "minecraft:chest"},
+  "L": {"tag": "minecraft:logs"}
+ },
+ "result": {"id": "civilization:carroca", "count": 1}
+}

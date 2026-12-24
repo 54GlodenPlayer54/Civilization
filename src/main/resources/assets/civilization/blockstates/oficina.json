@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "civilization:block/oficina"
+  },
+  "facing=east": {
+   "model": "civilization:block/oficina",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "civilization:block/oficina",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "civilization:block/oficina",
+   "y": 270
+  }
+ }
+}

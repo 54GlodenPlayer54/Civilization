@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CIC",
+  "CFC",
+  "CCC"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:cobblestone"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "F": {
+   "item": "minecraft:furnace"
+  }
+ },
+ "result": {
+  "id": "civilization:ferraria",
+  "count": 1
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PBP",
+  "PRP",
+  "PDP"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "B": {
+   "tag": "minecraft:beds"
+  },
+  "R": {
+   "item": "minecraft:barrel"
+  },
+  "D": {
+   "tag": "minecraft:wooden_doors"
+  }
+ },
+ "result": {
+  "id": "civilization:estalagem",
+  "count": 1
+ }
+}

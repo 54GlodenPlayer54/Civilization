@@ -1,0 +1,23 @@
+{
+ "target": "cobblemon:rowlet",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "minecraft:arrow",
+    "quantityRange": "1-3"
+   },
+   {
+    "item": "minecraft:feather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:chicken"
+   },
+   {
+    "item": "cobblemon:miracle_seed",
+    "percentage": 5.0
+   }
+  ]
+ }
+}

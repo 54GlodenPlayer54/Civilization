@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PPP",
+  "BLB",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "B": {
+   "item": "minecraft:bookshelf"
+  },
+  "L": {
+   "item": "minecraft:lectern"
+  }
+ },
+ "result": {
+  "id": "civilization:biblioteca",
+  "count": 1
+ }
+}

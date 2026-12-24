@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "civilization:block/biblioteca"
+  },
+  "facing=east": {
+   "model": "civilization:block/biblioteca",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "civilization:block/biblioteca",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "civilization:block/biblioteca",
+   "y": 270
+  }
+ }
+}

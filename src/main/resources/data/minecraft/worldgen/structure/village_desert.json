@@ -1,0 +1,7 @@
+{
+  "type": "civilization:cidade",
+  "biomes": "#civilization:has_structure/cidade_desert",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

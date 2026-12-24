@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:cofagrigus",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:totem_of_undying",
+    "percentage": 2
+   },
+   {
+    "item": "cobblemon:spell_tag",
+    "percentage": 5.0
+   }
+  ]
+ }
+}

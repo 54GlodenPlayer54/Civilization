@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PLP",
+  "BSB",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "L": {
+   "item": "minecraft:lantern"
+  },
+  "B": {
+   "item": "minecraft:barrel"
+  },
+  "S": {
+   "item": "minecraft:furnace"
+  }
+ },
+ "result": {
+  "id": "civilization:taverna",
+  "count": 1
+ }
+}

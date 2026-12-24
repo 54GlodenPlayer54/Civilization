@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {"item": "civilization:carroca_nv2"},
+  {"item": "minecraft:barrel"},
+  {"item": "minecraft:iron_ingot"},
+  {"item": "minecraft:iron_ingot"},
+  {"item": "minecraft:iron_ingot"},
+  {"item": "minecraft:iron_ingot"},
+  {"item": "minecraft:leather"},
+  {"item": "minecraft:leather"}
+ ],
+ "result": {"id": "civilization:carroca_nv3", "count": 1}
+}

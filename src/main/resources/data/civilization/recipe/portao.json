@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SLS",
+  "FEF",
+  "S S"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:stone_bricks"
+  },
+  "L": {
+   "item": "minecraft:lantern"
+  },
+  "F": {
+   "tag": "minecraft:fence_gates"
+  },
+  "E": {
+   "item": "minecraft:emerald"
+  }
+ },
+ "result": {
+  "id": "civilization:portao",
+  "count": 1
+ }
+}

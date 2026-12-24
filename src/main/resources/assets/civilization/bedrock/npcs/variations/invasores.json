@@ -1,0 +1,726 @@
+{
+ "name": "cobblemon:standard",
+ "order": 60,
+ "variations": [
+  {
+   "aspects": [
+    "civilization-incendiarios-m-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/incendiarios/m/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-incendiarios-m-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/incendiarios/m/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-incendiarios-m-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/incendiarios/m/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-incendiarios-m-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/incendiarios/m/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-incendiarios-m-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/incendiarios/m/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-incendiarios-f-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/incendiarios/f/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-incendiarios-f-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/incendiarios/f/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-incendiarios-f-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/incendiarios/f/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-incendiarios-f-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/incendiarios/f/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-incendiarios-f-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/incendiarios/f/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-arqueiros-m-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/arqueiros/m/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-arqueiros-m-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/arqueiros/m/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-arqueiros-m-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/arqueiros/m/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-arqueiros-m-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/arqueiros/m/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-arqueiros-m-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/arqueiros/m/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-arqueiros-f-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/arqueiros/f/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-arqueiros-f-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/arqueiros/f/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-arqueiros-f-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/arqueiros/f/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-arqueiros-f-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/arqueiros/f/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-arqueiros-f-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/arqueiros/f/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-catadores-m-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/catadores/m/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-catadores-m-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/catadores/m/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-catadores-m-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/catadores/m/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-catadores-m-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/catadores/m/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-catadores-m-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/catadores/m/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-catadores-f-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/catadores/f/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-catadores-f-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/catadores/f/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-catadores-f-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/catadores/f/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-catadores-f-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/catadores/f/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-catadores-f-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/catadores/f/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-assaltantes-m-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/assaltantes/m/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-assaltantes-m-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/assaltantes/m/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-assaltantes-m-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/assaltantes/m/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-assaltantes-m-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/assaltantes/m/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-assaltantes-m-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/assaltantes/m/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-assaltantes-f-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/assaltantes/f/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-assaltantes-f-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/assaltantes/f/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-assaltantes-f-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/assaltantes/f/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-assaltantes-f-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/assaltantes/f/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-assaltantes-f-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/assaltantes/f/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-cacadores-m-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/cacadores/m/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-cacadores-m-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/cacadores/m/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-cacadores-m-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/cacadores/m/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-cacadores-m-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/cacadores/m/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-cacadores-m-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/cacadores/m/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-cacadores-f-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/cacadores/f/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-cacadores-f-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/cacadores/f/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-cacadores-f-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/cacadores/f/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-cacadores-f-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/cacadores/f/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-cacadores-f-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/cacadores/f/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-piratas-m-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/piratas/m/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-piratas-m-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/piratas/m/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-piratas-m-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/piratas/m/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-piratas-m-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/piratas/m/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-piratas-m-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/piratas/m/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-piratas-f-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/piratas/f/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-piratas-f-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/piratas/f/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-piratas-f-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/piratas/f/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-piratas-f-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/piratas/f/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-piratas-f-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/piratas/f/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-coveiros-m-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/coveiros/m/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-coveiros-m-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/coveiros/m/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-coveiros-m-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/coveiros/m/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-coveiros-m-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/coveiros/m/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-coveiros-m-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/coveiros/m/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-coveiros-f-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/coveiros/f/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-coveiros-f-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/coveiros/f/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-coveiros-f-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/coveiros/f/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-coveiros-f-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/coveiros/f/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-coveiros-f-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/coveiros/f/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-mentalistas-m-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/mentalistas/m/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-mentalistas-m-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/mentalistas/m/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-mentalistas-m-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/mentalistas/m/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-mentalistas-m-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/mentalistas/m/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-mentalistas-m-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:steve.geo",
+   "texture": "civilization:textures/entity/npc/mentalistas/m/5.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-mentalistas-f-1"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/mentalistas/f/1.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-mentalistas-f-2"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/mentalistas/f/2.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-mentalistas-f-3"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/mentalistas/f/3.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-mentalistas-f-4"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/mentalistas/f/4.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "civilization-mentalistas-f-5"
+   ],
+   "poser": "cobblemon:standard",
+   "model": "cobblemon:alex.geo",
+   "texture": "civilization:textures/entity/npc/mentalistas/f/5.png",
+   "layers": []
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PPP",
+  "PDP",
+  "CCC"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "D": {
+   "tag": "minecraft:wooden_doors"
+  },
+  "C": {
+   "item": "minecraft:cobblestone"
+  }
+ },
+ "result": {
+  "id": "civilization:house",
+  "count": 1
+ }
+}

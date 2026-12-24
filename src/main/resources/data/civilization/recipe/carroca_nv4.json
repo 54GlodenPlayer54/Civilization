@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {"item": "civilization:carroca_nv3"},
+  {"item": "minecraft:chest"},
+  {"item": "minecraft:chest"},
+  {"item": "minecraft:white_wool"},
+  {"item": "minecraft:white_wool"},
+  {"item": "minecraft:white_wool"},
+  {"item": "minecraft:gold_ingot"},
+  {"item": "minecraft:gold_ingot"}
+ ],
+ "result": {"id": "civilization:carroca_nv4", "count": 1}
+}

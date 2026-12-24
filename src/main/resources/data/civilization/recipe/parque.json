@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "FSF",
+  "LDL",
+  "PPP"
+ ],
+ "key": {
+  "F": {
+   "tag": "minecraft:flowers"
+  },
+  "S": {
+   "tag": "minecraft:saplings"
+  },
+  "L": {
+   "tag": "minecraft:leaves"
+  },
+  "D": {
+   "item": "minecraft:bone_meal"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "id": "civilization:parque",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "civilization:block/portao"
+  },
+  "facing=east": {
+   "model": "civilization:block/portao",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "civilization:block/portao",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "civilization:block/portao",
+   "y": 270
+  }
+ }
+}

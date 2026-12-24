@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PPP",
+  "PTP",
+  "CCC"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "T": {
+   "item": "minecraft:crafting_table"
+  },
+  "C": {
+   "item": "minecraft:cobblestone"
+  }
+ },
+ "result": {
+  "id": "civilization:casa_do_construtor",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "civilization:block/warehouse"
+  },
+  "facing=east": {
+   "model": "civilization:block/warehouse",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "civilization:block/warehouse",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "civilization:block/warehouse",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "civilization:block/casa_do_construtor"
+  },
+  "facing=east": {
+   "model": "civilization:block/casa_do_construtor",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "civilization:block/casa_do_construtor",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "civilization:block/casa_do_construtor",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "target": "cobblemon:persian",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "minecraft:emerald",
+    "percentage": 4,
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "cobblemon:quick_claw",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:pinap_berry",
+    "percentage": 5.0
+   }
+  ]
+ }
+}

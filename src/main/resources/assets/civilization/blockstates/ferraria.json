@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "civilization:block/ferraria"
+  },
+  "facing=east": {
+   "model": "civilization:block/ferraria",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "civilization:block/ferraria",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "civilization:block/ferraria",
+   "y": 270
+  }
+ }
+}

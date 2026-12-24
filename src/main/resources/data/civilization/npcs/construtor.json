@@ -1,0 +1,13 @@
+{
+ "resourceIdentifier": "cobblemon:standard",
+ "hitbox": "player",
+ "names": [
+  "civilization.role.builder.male"
+ ],
+ "canDespawn": false,
+ "isInvulnerable": true,
+ "allowProjectileHits": false,
+ "battleConfiguration": {
+  "canChallenge": false
+ }
+}

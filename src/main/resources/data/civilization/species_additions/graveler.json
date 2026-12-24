@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:graveler",
+ "drops": {
+  "amount": 6,
+  "entries": [
+   {
+    "item": "minecraft:coal",
+    "quantityRange": "1-3"
+   },
+   {
+    "item": "minecraft:gravel",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "cobblemon:everstone",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:black_augurite",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:rindo_berry",
+    "percentage": 5.0
+   }
+  ]
+ }
+}

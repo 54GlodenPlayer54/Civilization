@@ -29,7 +29,3 @@ Versions are set in `gradle.properties`. The mod metadata reads them from there.
 ## Translations
 
 Language files are in `src/main/resources/assets/civilization/lang`. Copy `en_us.json`, rename it to your language code and translate the values. Keep the keys and the `%s` placeholders.
-
-## Blueprints, models and textures
-
-The scripts in `tools/` write the blueprints, block models and textures into `src/main/resources`. Change the script and run it again instead of editing the files by hand. They need Python 3 with Pillow and NumPy.

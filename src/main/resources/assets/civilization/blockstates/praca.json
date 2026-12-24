@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "civilization:block/praca"
+  },
+  "facing=east": {
+   "model": "civilization:block/praca",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "civilization:block/praca",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "civilization:block/praca",
+   "y": 270
+  }
+ }
+}

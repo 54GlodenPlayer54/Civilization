@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PSP",
+  "CTC",
+  "CFC"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "S": {
+   "item": "minecraft:stonecutter"
+  },
+  "C": {
+   "item": "minecraft:cobblestone"
+  },
+  "T": {
+   "item": "minecraft:crafting_table"
+  },
+  "F": {
+   "item": "minecraft:furnace"
+  }
+ },
+ "result": {
+  "id": "civilization:oficina",
+  "count": 1
+ }
+}

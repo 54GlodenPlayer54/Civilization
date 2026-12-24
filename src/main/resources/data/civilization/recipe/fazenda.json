@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PHP",
+  "PTP",
+  "DDD"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "H": {
+   "tag": "minecraft:hoes"
+  },
+  "T": {
+   "item": "minecraft:crafting_table"
+  },
+  "D": {
+   "item": "minecraft:dirt"
+  }
+ },
+ "result": {
+  "id": "civilization:fazenda",
+  "count": 1
+ }
+}

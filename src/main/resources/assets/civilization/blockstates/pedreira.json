@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "civilization:block/pedreira"
+  },
+  "facing=east": {
+   "model": "civilization:block/pedreira",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "civilization:block/pedreira",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "civilization:block/pedreira",
+   "y": 270
+  }
+ }
+}

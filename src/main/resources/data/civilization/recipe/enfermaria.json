@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PGP",
+  "WCW",
+  "PBP"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "G": {
+   "item": "minecraft:glistering_melon_slice"
+  },
+  "W": {
+   "item": "minecraft:white_wool"
+  },
+  "C": {
+   "item": "minecraft:cauldron"
+  },
+  "B": {
+   "tag": "minecraft:beds"
+  }
+ },
+ "result": {
+  "id": "civilization:enfermaria",
+  "count": 1
+ }
+}

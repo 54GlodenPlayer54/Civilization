@@ -1,0 +1,32 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "cobblemon"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PAP",
+  "CIC",
+  "CCC"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "A": {
+   "tag": "cobblemon:apricorns"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "C": {
+   "item": "minecraft:cobblestone"
+  }
+ },
+ "result": {
+  "id": "civilization:pokemon_center",
+  "count": 1
+ }
+}

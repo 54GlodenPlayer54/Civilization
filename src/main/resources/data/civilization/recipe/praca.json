@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "FSF",
+  "SLS",
+  "SSS"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:cobblestone"
+  },
+  "F": {
+   "tag": "minecraft:flowers"
+  },
+  "L": {
+   "item": "minecraft:lantern"
+  }
+ },
+ "result": {
+  "id": "civilization:praca",
+  "count": 1
+ }
+}

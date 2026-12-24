@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#civilization:has_structure/cidade_desert",
+    "#civilization:has_structure/cidade_plains",
+    "#civilization:has_structure/cidade_savanna",
+    "#civilization:has_structure/cidade_snowy",
+    "#civilization:has_structure/cidade_taiga"
+  ]
+}

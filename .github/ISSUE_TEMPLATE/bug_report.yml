@@ -1,0 +1,34 @@
+name: Bug report
+description: Something is broken or does not work as described.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Civilization version
+      placeholder: 1.00.0
+    validations:
+      required: true
+  - type: input
+    id: neoforge
+    attributes:
+      label: NeoForge version
+      placeholder: 21.1.268
+    validations:
+      required: true
+  - type: input
+    id: cobblemon
+    attributes:
+      label: Cobblemon version (if installed)
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report
+      description: Attach logs/latest.log or the file from crash-reports/.

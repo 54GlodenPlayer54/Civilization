@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {"item": "civilization:carroca"},
+  {"item": "minecraft:chest"},
+  {"item": "minecraft:iron_ingot"},
+  {"item": "minecraft:iron_ingot"},
+  {"tag": "minecraft:logs"},
+  {"tag": "minecraft:logs"}
+ ],
+ "result": {"id": "civilization:carroca_nv2", "count": 1}
+}

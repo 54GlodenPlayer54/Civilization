@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "cobblemon"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "AAA",
+  "PTP",
+  "PPP"
+ ],
+ "key": {
+  "A": {
+   "tag": "cobblemon:apricorns"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "T": {
+   "item": "minecraft:crafting_table"
+  }
+ },
+ "result": {
+  "id": "civilization:apricorn_collector",
+  "count": 1
+ }
+}

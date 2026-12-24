@@ -1,0 +1,23 @@
+{
+ "target": "cobblemon:combusken",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "minecraft:blaze_rod",
+    "percentage": 28
+   },
+   {
+    "item": "minecraft:feather",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "minecraft:chicken"
+   },
+   {
+    "item": "cobblemon:charcoal_stick",
+    "percentage": 10.0
+   }
+  ]
+ }
+}

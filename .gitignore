@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Game runs
+run/
+runs/
+logs/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db

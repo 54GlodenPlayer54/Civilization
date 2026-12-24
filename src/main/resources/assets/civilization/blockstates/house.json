@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "civilization:block/house"
+  },
+  "facing=east": {
+   "model": "civilization:block/house",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "civilization:block/house",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "civilization:block/house",
+   "y": 270
+  }
+ }
+}

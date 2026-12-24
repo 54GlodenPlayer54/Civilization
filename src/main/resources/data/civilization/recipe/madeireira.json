@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "LAL",
+  "LTL",
+  "PPP"
+ ],
+ "key": {
+  "L": {
+   "tag": "minecraft:logs"
+  },
+  "A": {
+   "tag": "minecraft:axes"
+  },
+  "T": {
+   "item": "minecraft:crafting_table"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "id": "civilization:madeireira",
+  "count": 1
+ }
+}

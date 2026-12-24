@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:shellder",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "minecraft:shulker_shell",
+    "percentage": 4
+   },
+   {
+    "item": "cobblemon:aspear_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:shell_bell",
+    "percentage": 2.5
+   }
+  ]
+ }
+}

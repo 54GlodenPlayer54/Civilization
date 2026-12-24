@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "WWW",
+  "PEP",
+  "PCP"
+ ],
+ "key": {
+  "W": {
+   "tag": "minecraft:wool"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "E": {
+   "item": "minecraft:emerald"
+  },
+  "C": {
+   "item": "minecraft:chest"
+  }
+ },
+ "result": {
+  "id": "civilization:mercado",
+  "count": 1
+ }
+}

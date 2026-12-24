@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CSC",
+  "PBP",
+  "CCC"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:cobblestone"
+  },
+  "S": {
+   "item": "minecraft:iron_sword"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "B": {
+   "item": "minecraft:shield"
+  }
+ },
+ "result": {
+  "id": "civilization:quartel",
+  "count": 1
+ }
+}

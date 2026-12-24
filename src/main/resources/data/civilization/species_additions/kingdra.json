@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:kingdra",
+ "drops": {
+  "amount": 8,
+  "entries": [
+   {
+    "item": "minecraft:trident",
+    "percentage": 1
+   },
+   {
+    "item": "minecraft:ink_sac",
+    "quantityRange": "0-3"
+   },
+   {
+    "item": "minecraft:prismarine_shard",
+    "quantityRange": "0-3"
+   },
+   {
+    "item": "cobblemon:dragon_scale",
+    "percentage": 10.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "target": "cobblemon:koffing",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "minecraft:gunpowder",
+    "percentage": 18,
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "cobblemon:black_sludge",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:smoke_ball",
+    "percentage": 2.5
+   }
+  ]
+ }
+}

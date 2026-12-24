@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:dusknoir",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "minecraft:wither_skeleton_skull",
+    "percentage": 4
+   },
+   {
+    "item": "minecraft:phantom_membrane",
+    "percentage": 10.0
+   },
+   {
+    "item": "cobblemon:reaper_cloth",
+    "percentage": 10.0
+   },
+   {
+    "item": "cobblemon:kasib_berry",
+    "percentage": 10.0
+   }
+  ]
+ }
+}

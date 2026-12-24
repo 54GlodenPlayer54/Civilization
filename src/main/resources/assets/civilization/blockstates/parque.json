@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "civilization:block/parque"
+  },
+  "facing=east": {
+   "model": "civilization:block/parque",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "civilization:block/parque",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "civilization:block/parque",
+   "y": 270
+  }
+ }
+}

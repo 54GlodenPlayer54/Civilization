@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:magneton",
+ "drops": {
+  "amount": 6,
+  "entries": [
+   {
+    "item": "minecraft:redstone",
+    "quantityRange": "1-4"
+   },
+   {
+    "item": "minecraft:raw_iron",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "cobblemon:magnet",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:metal_coat",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:shuca_berry",
+    "percentage": 5.0
+   }
+  ]
+ }
+}

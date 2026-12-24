@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CKC",
+  "CTC",
+  "CCC"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:cobblestone"
+  },
+  "K": {
+   "tag": "minecraft:pickaxes"
+  },
+  "T": {
+   "item": "minecraft:crafting_table"
+  }
+ },
+ "result": {
+  "id": "civilization:pedreira",
+  "count": 1
+ }
+}
