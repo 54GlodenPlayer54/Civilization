@@ -1,0 +1,101 @@
+plugins {
+    id 'java-library'
+    id 'idea'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    maven {
+        name = 'Impact Development' // Cobblemon
+        url = 'https://maven.impactdev.net/repository/development/'
+        content { includeGroupAndSubgroups 'com.cobblemon' }
+    }
+    maven {
+        name = 'Kotlin for Forge' // required by Cobblemon
+        url = 'https://thedarkcolour.github.io/KotlinForForge/'
+        content { includeGroup 'thedarkcolour' }
+    }
+    mavenCentral()
+}
+
+// Fills neoforge.mods.toml with the values from gradle.properties
+def generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    def values = [
+        minecraft_version_range: minecraft_version_range,
+        neo_version_range      : neo_version_range,
+        loader_version_range   : loader_version_range,
+        mod_id                 : mod_id,
+        mod_name               : mod_name,
+        mod_license            : mod_license,
+        mod_version            : mod_version,
+        mod_authors            : mod_authors,
+        mod_description        : mod_description
+    ]
+    inputs.properties values
+    expand values
+    from 'src/main/templates'
+    into 'build/generated/sources/modMetadata'
+}
+sourceSets.main.resources.srcDir generateModMetadata
+
+neoForge {
+    version = neo_version
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        configureEach {
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+
+    ideSyncTask generateModMetadata
+}
+
+dependencies {
+    // Cobblemon is optional: only needed to compile the integration.
+    // The dev game runs without it unless -PwithCobblemon is set.
+    compileOnly "com.cobblemon:neoforge:${cobblemon_version}"
+    compileOnly "thedarkcolour:kotlinforforge-neoforge:${kotlinforforge_version}"
+    if (project.hasProperty('withCobblemon')) {
+        runtimeOnly "com.cobblemon:neoforge:${cobblemon_version}"
+        runtimeOnly "thedarkcolour:kotlinforforge-neoforge:${kotlinforforge_version}"
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    from 'LICENSE'
+}
+
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
+}
